@@ -2,13 +2,13 @@
 
 QA Analyst in Brazil · Fluent English · Remote, with strong US time-zone overlap.
 
-I started in customer support for a B2G ERP platform (phone, tickets, remote access), then moved to QA in three months. I test functionally, exploratorily and for regression, sign off releases, and build Playwright, TypeScript and AI automation. I'm a COREX Studios co-founder (sites, WhatsApp AI agents, RAG knowledge bases) and study Systems Analysis and Development (ADS).
+I started in customer support for a B2G ERP platform (phone, tickets, remote access) and moved to QA three months later. Now I test and sign off releases, and automate what I can with Playwright, TypeScript and AI. On the side I co-founded COREX Studios (websites, WhatsApp AI agents, RAG knowledge bases), and I'm studying Systems Analysis and Development.
 
 ## Work highlights <sub>B2G ERP company · 2026–present</sub>
 
 <img src="https://raw.githubusercontent.com/arthurribettm/alfredo/main/docs/assets/alfredo-icon.png" width="72" alt="Alfredo icon">
 
-- **Alfredo:** I built a daily Playwright robot with Claude Code. It checks 100+ screens on two servers unattended and posts to a dashboard, saving 30+ hours a week. [Rebuild](https://github.com/arthurribettm/alfredo) · [dashboard](https://arthurribettm.github.io/alfredo/).
+- **Alfredo:** I built a daily Playwright robot with Claude Code. It checks 100+ screens on two servers unattended and posts to a dashboard, saving 30+ hours a week. [Open-source rebuild](https://github.com/arthurribettm/alfredo) · [dashboard](https://arthurribettm.github.io/alfredo/).
 - **Release sign-off:** Google Apps Script creates and sends merge requests. The workflow has 50 automated tests; the library build is automated too.
 - **Support to QA:** Promoted in three months, the fastest promotion on record there.
 
@@ -29,10 +29,4 @@ Playwright · TypeScript · Claude Code · Claude API · Codex · Ollama · MCP 
 
 [Portfolio](https://arthurribettm.github.io) · [LinkedIn](https://www.linkedin.com/in/arthurribettm) · [Email](mailto:magalhaesarthurr@gmail.com)
 
-## Why I built this page
-
-I made this page to share my QA work and side projects. Client and employer work stays private.
-
-## Known limitations / next steps
-
-Practice projects and open-source rebuilds; no internal code, data or screens. Still building them.
+Employer and client work stays private. The repos above are practice projects and from-scratch rebuilds, with no internal code, data or screens.
