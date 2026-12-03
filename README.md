@@ -1,22 +1,27 @@
 ## Arthur Ribett Magalhães
 
-AI Builder e Analista de QA na E&L Produções de Software. Construo com IA ferramentas que outras pessoas usam no dia a dia.
+**Technical Support & QA Analyst · Playwright test automation · AI workflows**
+Brazil (UTC-3, strong US overlap) · Fluent English · Remote
 
-**Agora**
+I troubleshoot software issues for end users, turn bug reports into clear reproduction steps for engineers, and build test and workflow automation with Playwright, TypeScript and AI agents.
 
-- Criei o **Alfredo**, automação de testes E2E com Claude Code e Playwright. Percorre 100+ telas do sistema, roda sozinho todos os dias e economiza 30+ h/semana de teste manual do time.
-- Automatizei o pedido de merge (Google Apps Script, coberto por 50 testes) e a geração de bibliotecas.
-- Orquestro agentes por tipo de tarefa (Claude Code, Codex, Ollama, Kimi) e estou montando uma IA local com Ollama.
-- Estudo Análise e Desenvolvimento de Sistemas na UniBF.
+**What I do**
 
-**Projetos pessoais**
+- **Support:** started in customer support for a B2G ERP platform (phone, ticketing, remote access), solving Tier 1 issues and escalating bugs with reproducible steps. Promoted to QA Analyst in 3 months.
+- **QA & automation:** functional, exploratory and regression testing plus release sign-off. Built **Alfredo**, a daily E2E regression robot with Claude Code and Playwright that covers 100+ screens and saves the team 30+ hours/week.
+- **Process automation:** automated merge requests with Google Apps Script (50 automated tests). Co-founder of COREX Studios (sites, WhatsApp AI agents, RAG knowledge bases).
+- **Education:** Systems Analysis and Development (ADS), in progress.
 
-- **Estação de IA 24/7**: agente no Telegram que aciona o Claude Code e versiona o trabalho em Git.
-- **Ordem do Dia**: app de estudos com React, Supabase e Vercel.
-- **Atlas Sports**: catálogo online com pedido direto pelo WhatsApp, no Netlify.
+**Personal projects**
 
-**Ferramentas**
+- **24/7 AI station:** Telegram agent that runs Claude Code and versions the work in Git.
+- **Ordem do Dia:** study app with React, Supabase and Vercel.
+- **Atlas Sports:** online catalog with ordering straight to WhatsApp, on Netlify.
 
-Claude Code · Claude API · Codex · Ollama · MCP · Playwright · TypeScript · n8n · Google Apps Script · React · Next.js · Supabase · Vercel
+**Tools**
 
-[Portfólio](https://arthurribettm.github.io) · [LinkedIn](https://www.linkedin.com/in/arthurribettm) · Domingos Martins, ES · remoto
+Playwright · TypeScript · Claude Code · Claude API · Codex · Ollama · MCP · n8n · Google Apps Script · React · Next.js · Supabase · Vercel · Git
+
+[Portfolio](https://arthurribettm.github.io) · [LinkedIn](https://www.linkedin.com/in/arthurribettm) · [Email](mailto:magalhaesarthurr@gmail.com)
+
+<sub>Client and employer work stays private.</sub>
