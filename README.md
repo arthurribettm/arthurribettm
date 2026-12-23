@@ -15,7 +15,6 @@ I started in customer support for a B2G ERP platform (phone, tickets, remote acc
 ## Projects
 
 - [alfredo](https://github.com/arthurribettm/alfredo): open-source rebuild of the QA robot I run at work. Playwright, TypeScript, daily GitHub Actions run, live dashboard and an eight-chapter guide.
-- [excalidraw-qa](https://github.com/arthurribettm/excalidraw-qa): Playwright tests on a real open-source app (Excalidraw) in Chromium, Firefox and WebKit, with accessibility scans, exploratory notes and bug reports.
 - [leme-case-study](https://github.com/arthurribettm/leme-case-study): Leme, the clinic management platform I'm building at COREX Studios. In pilot with two clinics.
 - [multi-ai-dev-workflow](https://github.com/arthurribettm/multi-ai-dev-workflow): how I run Claude Code, Codex and Antigravity together, routing each task by type, risk and remaining quota.
 
