@@ -2,11 +2,12 @@
 
 QA Analyst in Brazil (UTC-3) who also writes the code. I design, build and test automation with **Playwright**, **TypeScript** and **Google Apps Script**, and use AI to remove the slow steps. Fluent English.
 
-At work, my main project is a test robot that covers more than 100 screens in 3 environments. It runs on weekdays, repeats any screen that fails, and separates product defects from its own failures.
+At work, my main project is a test robot that covers more than 400 screens in 3 environments. It runs on weekdays, repeats any screen that fails, and separates product defects from its own failures.
 
 ### Start here
 
 - **[Alfredo](https://github.com/arthurribettm/alfredo)**: the public version of that robot, written from scratch against practice sites. See the [live dashboard](https://arthurribettm.github.io/alfredo/).
+- **[Tenant isolation lab](https://github.com/arthurribettm/tenant-isolation-lab)**: a small API where tests prove that one company cannot see another's data. Postgres Row-Level Security, Playwright and planted defects the suite has to catch.
 - **[Leme](https://github.com/arthurribettm/leme-case-study)**: my own clinic management product, built and tested by me and in use by its first paying customers. React, TypeScript and Supabase.
 - **[How I work with AI](https://github.com/arthurribettm/multi-ai-dev-workflow)**: how I use Claude Code, Codex and Antigravity while keeping test design and the review of every change.
 
