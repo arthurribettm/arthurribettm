@@ -1,3 +1,5 @@
+[English](README.md) · [Português](README.pt-BR.md)
+
 ## Arthur Ribett Magalhães
 
 QA Analyst in Brazil (UTC-3) who also writes the code. I design, build and test automation with **Playwright**, **TypeScript** and **Google Apps Script**, and use AI to remove the slow steps. Fluent English.
