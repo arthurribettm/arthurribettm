@@ -9,9 +9,8 @@ No trabalho, meu principal projeto é um robô de testes que cobre mais de 400 t
 ### Comece por aqui
 
 - **[Alfredo](https://github.com/arthurribettm/alfredo)**: a versão pública desse robô, feita do zero com IA. Ele testa um ERP fictício de 108 telas e achou 20 dos 26 defeitos plantados num teste às cegas. Veja o [painel ao vivo](https://arthurribettm.github.io/alfredo/pt/).
+- **[Uma conversa, várias IAs](https://github.com/arthurribettm/multi-ai-dev-workflow/blob/main/README.pt-BR.md)**: como eu conduzo várias IAs por um chat só, com papéis, fila, memória em arquivos e painel. Vem com um kit pronto para copiar.
 - **[Tenant isolation lab](https://github.com/arthurribettm/tenant-isolation-lab)**: uma pequena API onde os testes provam que uma empresa não consegue ver os dados de outra. Postgres Row-Level Security, Playwright e defeitos plantados que a suíte precisa pegar.
-- **[Leme](https://github.com/arthurribettm/leme-case-study)**: meu próprio produto de gestão de clínicas, construído e testado por mim e em uso pelos primeiros clientes pagantes. React, TypeScript e Supabase.
-- **[Como eu trabalho com IA](https://github.com/arthurribettm/multi-ai-dev-workflow)**: como eu uso Claude Code, Codex e Antigravity mantendo comigo o desenho dos testes e a revisão de cada mudança.
 
 [Portfólio](https://arthurribettm.github.io) | [LinkedIn](https://www.linkedin.com/in/arthurribettm) | [magalhaesarthurr@gmail.com](mailto:magalhaesarthurr@gmail.com)
 
