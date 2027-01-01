@@ -2,7 +2,7 @@
 
 ## Arthur Ribett Magalhães
 
-QA Analyst in Brazil (UTC-3) who also writes the code. I design, build and test automation with **Playwright**, **TypeScript** and **Google Apps Script**, and use AI to remove the slow steps. Fluent English.
+QA Analyst in Brazil (UTC-3) who also writes the code. I design, build and test automation with **Playwright** and **TypeScript**, test APIs and check data in **SQL**, and use AI to remove the slow steps. Fluent English.
 
 At work, my main project is a test robot that covers more than 400 screens in 3 environments. It runs on weekdays, repeats any screen that fails, and separates product defects from its own failures.
 
